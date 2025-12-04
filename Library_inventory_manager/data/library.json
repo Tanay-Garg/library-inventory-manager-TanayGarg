@@ -1,0 +1,20 @@
+[
+    {
+        "title": "Harry Potter",
+        "author": "J.K Rowling",
+        "isbn": "1023",
+        "status": "available"
+    },
+    {
+        "title": "Wompy Kid",
+        "author": "A.R Rahman",
+        "isbn": "2000",
+        "status": "available"
+    },
+    {
+        "title": "Stranger Things",
+        "author": "Duffer Brothers",
+        "isbn": "011",
+        "status": "available"
+    }
+]
